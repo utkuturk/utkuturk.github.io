@@ -17,8 +17,6 @@
 .home-hero-copy p {
   margin: 0 0 0.8rem;
   line-height: 1.45;
-  text-align: justify;
-  hyphens: auto;
 }
 
 /* everything after the first intro paragraph is a touch smaller */
