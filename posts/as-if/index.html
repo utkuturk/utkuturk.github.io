@@ -63,14 +63,34 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-V0SVR4S6DQ"></script>
+<script>
+(() => {
+  const measurementId = 'G-V0SVR4S6DQ';
+  const optOutCookie = 'site_analytics=off';
+  const action = window.location.hash;
 
-<script type="text/javascript">
+  if (action === '#analytics-off' || action === '#analytics-on') {
+    const turningOff = action === '#analytics-off';
+    document.cookie = turningOff
+      ? optOutCookie + '; Max-Age=31536000; Path=/; Secure; SameSite=Lax'
+      : 'site_analytics=; Max-Age=0; Path=/; Secure; SameSite=Lax';
+    history.replaceState(history.state, '', window.location.pathname + window.location.search);
+    // Skip analytics on the opt-out visit even if the browser blocks cookies.
+    if (turningOff) return;
+  }
 
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-V0SVR4S6DQ', { 'anonymize_ip': true});
+  if (document.cookie.split(';').some(cookie => cookie.trim() === optOutCookie)) return;
+
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', measurementId, {anonymize_ip: true});
+
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+  document.head.appendChild(tag);
+})();
 </script>
 <link href="../../site_libs/leipzig-0.8.0/leipzig.css" rel="stylesheet">
 <script src="../../site_libs/leipzig-0.8.0/leipzig.js"></script>
