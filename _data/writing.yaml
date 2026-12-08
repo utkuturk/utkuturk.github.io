@@ -17,6 +17,7 @@ journal_articles:
     journal: "Journal of Neurolinguistics"
     volume: "81"
     pages: "101383"
+    url: "https://www.sciencedirect.com/science/article/pii/S0911604426000746"
     doi: "10.1016/j.jneuroling.2026.101383"
     preprint: "https://www.biorxiv.org/content/10.1101/2025.05.02.651748v1"
 
@@ -37,6 +38,19 @@ journal_articles:
     pdf: "../files/pdfs/LacinaTurk2026.pdf"
     lingbuzz: "https://ling.auf.net/lingbuzz/010555"
     psyarxiv: "https://www.psyarxiv.org/preprint/uamg8/v2"
+
+  - authors: "Türk, U.; Phillips, C."
+    year: 2026
+    topic: "processing"
+    status: "submitted"
+    title: "When do attractors attract? Controllerhood viability gates agreement attraction"
+
+  - authors: "Türk, U.; Polinsky, M."
+    year: 2026
+    topic: "semantics"
+    status: "submitted to Glossa Psycholinguistics"
+    title: "Nowhere except under negation? Russian exceptive constructions in native and heritage grammars"
+    pdf: "../files/pdfs/TurkPolinsky2026.pdf"
 
   - authors: "Türk, U.; Logacev, P."
     year: 2024
@@ -80,19 +94,6 @@ book_chapters:
     pdf: "../files/pdfs/CanalisEtAl2024.pdf"
 
 in_progress:
-  - authors: "Türk, U.; Phillips, C."
-    year: 2026
-    topic: "processing"
-    status: "in prep."
-    title: "When do attractors attract? Controllerhood viability gates agreement attraction"
-
-  - authors: "Türk, U.; Polinsky, M."
-    year: 2026
-    topic: "semantics"
-    status: "submitted to Glossa Psycholinguistics"
-    title: "Nowhere except under negation? Russian exceptive constructions in native and heritage grammars"
-    pdf: "../files/pdfs/TurkPolinsky2026.pdf"
-
   - authors: "Türk, U.; Momma, S."
     year: 2026
     topic: "processing"

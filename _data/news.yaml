@@ -2,10 +2,12 @@ news:
   - date: "11/2026"
     description: "Review of Dan Parker's <em>Linguistic Illusions: A Case Study on Agreement Attraction</em> (with Radim Lacina) is in press in Journal of Linguistics."
     category: publication
+    extra: '<a href="/files/pdfs/LacinaTurk2026.pdf">pdf</a> · <a href="https://ling.auf.net/lingbuzz/010555">lingbuzz</a> · <a href="https://www.psyarxiv.org/preprint/uamg8/v2">psyarxiv</a>'
 
   - date: "11/2026"
     description: "New preprint with Masha Polinsky: <em>Nowhere except under negation? Russian exceptive constructions in native and heritage grammars</em>."
     category: publication
+    extra: '<a href="/files/pdfs/TurkPolinsky2026.pdf">pdf</a>'
 
   - date: "11/2026"
     description: "Teaching LING 449U (How words are built) at the University of Maryland: a seminar on morphology and language production, covering production models, Distributed Morphology, and Nanosyntax, with a student-run experiment."
