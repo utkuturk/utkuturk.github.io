@@ -34,6 +34,9 @@ journal_articles:
     title: 'Review of "Linguistic Illusions: A Case Study on Agreement Attraction" by Dan Parker'
     journal: "Journal of Linguistics"
     status: "in press"
+    pdf: "../files/pdfs/LacinaTurk2026.pdf"
+    lingbuzz: "https://ling.auf.net/lingbuzz/010555"
+    psyarxiv: "https://www.psyarxiv.org/preprint/uamg8/v2"
 
   - authors: "Türk, U.; Logacev, P."
     year: 2024
@@ -86,8 +89,9 @@ in_progress:
   - authors: "Türk, U.; Polinsky, M."
     year: 2026
     topic: "semantics"
-    status: "in prep."
+    status: "submitted to Glossa Psycholinguistics"
     title: "Nowhere except under negation? Russian exceptive constructions in native and heritage grammars"
+    pdf: "../files/pdfs/TurkPolinsky2026.pdf"
 
   - authors: "Türk, U.; Momma, S."
     year: 2026
@@ -103,7 +107,7 @@ in_progress:
     title: "Evidence for the role of abstract subjecthood in Turkish agreement comprehension"
     repo: "https://github.com/utkuturk/nom-vs-gen-attraction"
 
-  - authors: "Schwarz, F.; Renans, A.; … & Türk, U."
+  - authors: "Schwarz, F.; Renans, A.; Sağ, Y.; … & Türk, U."
     year: 2026
     topic: "semantics"
     status: "in prep."

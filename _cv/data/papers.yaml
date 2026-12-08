@@ -17,6 +17,10 @@
   links:
     - kind: "pdf"
       url: "https://go.umd.edu/turkreviewpdf"
+    - kind: "lingbuzz"
+      url: "https://ling.auf.net/lingbuzz/010555"
+    - kind: "psyarxiv"
+      url: "https://www.psyarxiv.org/preprint/uamg8/v2"
 - authors: "Türk, Utku and Logačev, Pavel"
   year: 2024
   title: "Agreement attraction in Turkish: The case of genitive attractors."
