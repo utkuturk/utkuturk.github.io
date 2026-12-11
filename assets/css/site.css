@@ -109,6 +109,11 @@ body.nav-fixed {
   }
 }
 
+main.content :where(p, li, dd, .ref-text):not(:where(header *, nav *, figcaption *, #experiment-container *)) {
+  text-align: justify;
+  hyphens: auto;
+}
+
 .ref-item {
   display: flex;
   align-items: flex-start;

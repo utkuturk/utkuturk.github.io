@@ -5,6 +5,7 @@ comments: false
 sidebar: false
 ---
 
+![[A sofa on the sidewalk, photo by me](https://www.flickr.com/photos/utkuturk/29089239957/)](/images/sofa.png){fig-alt="Black-and-white photograph of a sofa beside a planter" fig-align="center" width="800px"}
 
 ::: {.legend-box}
 <span class="legend-item topic-processing" data-topic="topic-processing">Processing</span>

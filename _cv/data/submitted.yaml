@@ -9,10 +9,12 @@
       url: "https://osf.io/p6243/overview?view_only=a4b4f0e64d924d48b68782169d646381"
 - authors: "Türk, Utku and Phillips, Colin"
   status: "Submitted to Journal of Memory and Language"
-  title: "When do attractors attract? Controllerhood viability gates agreement attraction"
+  title: "When do attractors attract? Controlling variability in agreement attraction in production"
   links:
     - kind: "pdf"
       url: "https://go.umd.edu/utkuphillipspdf"
+    - kind: "psyarxiv"
+      url: "https://www.psyarxiv.org/preprint/7wyw7/v1"
     - kind: "openmaterial"
       url: "https://go.umd.edu/utkuphillipsmaterials"
 - authors: "Türk, Utku and Polinsky, Masha"

@@ -8,3 +8,6 @@
 
 # machine-specific: points quarto at the python that owns the jupyter kernels
 _environment
+
+# local Google Analytics reports and credentials
+/report/

@@ -1,246 +1,282 @@
 workshops:
   - date: Summer 2024
     title: "Workshop on Sentence Production and Employing Production Experiments"
+    subject: psycholinguistics
     role: Workshop instructor
     school: University of Oxford
     notes: "Co-organized with Allison Dods, Rosa Lee, Colin Phillips"
   - date: Fall 2024
-    title: "LING 640: Psycholinguistics (with Ellen Lau)"
+    title: "LING 640: Psycholinguistics"
+    subject: psycholinguistics
     role: Workshop instructor
-    school: Linguistics Dept, University of Maryland
-    notes: "10 students; instructed 2 weeks on experimental methods and statistical analysis"
+    school: University of Maryland
+    prof: Ellen Lau
+    popul: 10
+    notes: "Two weeks on experimental methods and statistical analysis."
 
 invitedlect:
   - date: Fall 2024
     topic: "Nanosyntax Primer"
     title: "LING 590: Morphology"
-    prof: Faruk Akkus
-    school: University of Massachusets, Amherst
+    subject: grammar
+    prof: Faruk Akkuş
+    school: University of Massachusetts Amherst
   - date: Fall 2023
     topic: "Agreement Attraction and Grammar"
     title: "LING 240: Language and Mind"
+    subject: psycholinguistics
     prof: Tonia Bleam
     school: University of Maryland
   - date: Fall 2023
     topic: "Production System and Grammar"
     title: "LING 440: Grammar and Cognition"
+    subject: psycholinguistics
     prof: Ellen Lau
     school: University of Maryland
   - date: Spring 2019
-    topic: "Dimunitives and Nanosyntax in Turkish"
+    topic: "Diminutives and Nanosyntax in Turkish"
     title: "LING 202: Morphology"
+    subject: grammar
     prof: Aslı Göksel
-    school: Bogazici University
+    school: Boğaziçi University
 
 instructorumd:
   - date: Fall 2026
     title: "LING 449U: How words are built"
-    role: Class instructor
-    school: Linguistics Dept, University of Maryland
+    subject: psycholinguistics
+    role: Instructor
+    school: University of Maryland
     url: https://www.utkuturk.com/ling449u/
-    # notes: "Seminar on morphology and language production: production models, Distributed Morphology, Nanosyntax, and a student-run experiment"
+    notes: "A seminar on how speakers build complex words. We read models of production, Distributed Morphology, and Nanosyntax, then design, run, and analyze an experiment."
+    syl: https://www.utkuturk.com/ling449u/syllabus.html
 
 teachingumd:
   - date: Spring 2025
     title: "LING 200: Introduction to Linguistics"
+    subject: foundations
     prof: Tonia Bleam
     recitation: true
     url: https://www.utkuturk.com/ling200/
     role: Teaching assistant
     popul: 25
-    school: Linguistics Dept, University of Maryland
+    school: University of Maryland
   - date: Fall 2024
     title: "LING 440: Cognition and Grammar"
+    subject: psycholinguistics
     prof: Ellen Lau
     role: Teaching assistant
     popul: 25
-    school: Linguistics Dept, University of Maryland
+    school: University of Maryland
   - date: Spring 2024
     title: "ARHU 299: Machine Learning in Language and Art"
+    subject: methods
     prof: Omar Agha
     role: Teaching assistant
     popul: ~15
-    school: College of Arts and Humanities, University of Maryland
+    school: University of Maryland
     syl: /files/syli/299_s24.pdf
   - date: Fall 2023
     title: "LING 240: Language and Mind"
+    subject: psycholinguistics
     prof: Tonia Bleam
     role: Teaching assistant
     popul: ~20
-    school: Linguistics Dept, University of Maryland
+    school: University of Maryland
     syl: /files/syli/240_f23.pdf
 
 teaching:
   - date: Spring 2022
-    title: "Ling 360: Computational Methods in Linguistics"
+    title: "LING 360: Computational Methods in Linguistics"
+    subject: methods
     prof: Ümit Atlamaz
     recitation: true
     role: Teaching assistant
     popul: ~40
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/360_s22.pdf
   - date: Spring 2022
-    title: "Ling 314: Syntax & Semantics of Modern Turkish"
+    title: "LING 314: Syntax & Semantics of Modern Turkish"
+    subject: grammar
     prof: Ümit Atlamaz
     recitation: true
     role: Teaching assistant
     popul: ~40
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/314_s22.pdf
   - date: Fall 2021
-    title: "Ling 101: Introduction to Linguistics I"
+    title: "LING 101: Introduction to Linguistics I"
+    subject: foundations
     prof: Mine Nakipoğlu
     recitation: true
     role: Teaching assistant
     popul: ~80
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/101_f21.pdf
   - date: Fall 2021
-    title: "Ling 203: Syntax"
+    title: "LING 203: Syntax"
+    subject: grammar
     prof: Balkız Öztürk
     recitation: true
     role: Teaching assistant
     popul: ~80
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/203_f21.pdf
   - date: Spring 2021
-    title: "Ling 101: Introduction to Linguistics I"
-    prof: Pavel Logacev
+    title: "LING 101: Introduction to Linguistics I"
+    subject: foundations
+    prof: Pavel Logačev
     recitation: true
     role: Teaching assistant
     popul: ~125
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/101_s21.pdf
   - date: Spring 2021
-    title: "Ling 314: Syntax & Semantics of Modern Turkish"
+    title: "LING 314: Syntax & Semantics of Modern Turkish"
+    subject: grammar
     prof: Balkız Öztürk
     recitation: true
     role: Teaching assistant
     popul: ~90
-    school: Linguistics Dept, Bogazici University
-    syl: /files/syli/314_s21.pdf
+    school: Boğaziçi University
   - date: Spring 2021
-    title: "Ling 484: Computational Methods in Linguistics"
+    title: "LING 484: Computational Methods in Linguistics"
+    subject: methods
     prof: Ümit Atlamaz
     recitation: true
     role: Teaching assistant
     popul: ~50
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/484_s21.pdf
   - date: Fall 2020
-    title: "Ling 101: Introduction to Linguistics I"
+    title: "LING 101: Introduction to Linguistics I"
+    subject: foundations
     prof: Ömer Demirok
     recitation: true
     role: Teaching assistant
     popul: ~100
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/101_f20.pdf
   - date: Fall 2020
-    title: "Ling 203: Syntax"
+    title: "LING 203: Syntax"
+    subject: grammar
     prof: Balkız Öztürk
     recitation: true
     role: Teaching assistant
     popul: ~50
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/203_f20.pdf
   - date: Fall 2020
-    title: "Ling 313: Phonology & Morphology of Modern Turkish"
+    title: "LING 313: Phonology & Morphology of Modern Turkish"
+    subject: grammar
     prof: Metin Bağrıaçık
     recitation: true
     role: Teaching assistant
     popul: ~160
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/313_f2020.pdf
-    notes: "shared courseload with [Furkan Dikmen](https://furkandikmen.com/) & [Muhammed İleri](https://muhammedileri.github.io/)"
+    notes: "Shared teaching duties with Furkan Dikmen and Muhammed İleri."
   - date: Fall 2020
-    title: "Ling 411: Linguistic Methodology"
-    prof: Pavel Logacev
+    title: "LING 411: Linguistic Methodology"
+    subject: methods
+    prof: Pavel Logačev
     recitation: true
     role: Teaching assistant
     popul: ~40
-    school: Linguistics Dept, Bogazici University
-    syl: /files/syli/414_f20.pdf
-    notes: "contributed to Class Notes ([github](https://github.com/plogacev/ling411_lecture_notes_R)) as well as holding PS sessions for data wrangling and visualization in R"
+    school: Boğaziçi University
+    syl: /files/syli/411_f20.pdf
+    materials: https://github.com/plogacev/ling411_lecture_notes_R
+    notes: "Contributed to the class notes and led sessions on data wrangling and visualization in R."
   - date: Spring 2020
-    title: "Ling 202: Morphology"
+    title: "LING 202: Morphology"
+    subject: grammar
     prof: Aslı Göksel
     recitation: true
     role: Teaching assistant
     popul: ~100
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/202_s20.pdf
-    notes: "shared the workload with [Furkan Dikmen](https://furkandikmen.com/)"
+    notes: "Shared teaching duties with Furkan Dikmen."
   - date: Spring 2020
-    title: "Ling 206: Language Typology"
+    title: "LING 206: Language Typology"
+    subject: foundations
     prof: Metin Bağrıaçık
     recitation: true
     role: Teaching assistant
     popul: ~40
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/206_s20.pdf
   - date: Fall 2019
-    title: "Ling 101: Introduction to Linguistics I"
+    title: "LING 101: Introduction to Linguistics I"
+    subject: foundations
     prof: Meltem Kelepir
     recitation: true
     role: Teaching assistant
     popul: ~100
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/101_f19.pdf
   - date: Fall 2019
-    title: "Ling 313: Phonology & Morphology of Modern Turkish"
+    title: "LING 313: Phonology & Morphology of Modern Turkish"
+    subject: grammar
     prof: Aslı Göksel
     recitation: true
     role: Teaching assistant
     popul: ~100
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/313_f19.pdf
   - date: Spring 2019
-    title: "Ling 101: Introduction to Linguistics I"
+    title: "LING 101: Introduction to Linguistics I"
+    subject: foundations
     prof: Elena Guerzoni
     recitation: true
     role: Teaching assistant
     popul: ~70
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/101_s19.pdf
   - date: Spring 2019
-    title: "Ling 314: Syntax & Semantics of Modern Turkish"
+    title: "LING 314: Syntax & Semantics of Modern Turkish"
+    subject: grammar
     prof: Balkız Öztürk
     recitation: true
     role: Teaching assistant
     popul: ~100
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/314_s19.pdf
   - date: Fall 2018
-    title: "Ling 313: Phonology & Morphology of Modern Turkish"
+    title: "LING 313: Phonology & Morphology of Modern Turkish"
+    subject: grammar
     prof: Kadir Gökgöz
     recitation: true
     role: Teaching assistant
     popul: ~100
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/313_f18.pdf
   - date: Spring 2018
-    title: "Ling 101: Introduction to Linguistics I"
-    prof: Pavel Logacev
+    title: "LING 101: Introduction to Linguistics I"
+    subject: foundations
+    prof: Pavel Logačev
     recitation: true
     role: Teaching assistant
     popul: ~100
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/101_s18.pdf
   - date: Spring 2018
-    title: "Ling 102: Introduction to Linguistics II"
+    title: "LING 102: Introduction to Linguistics II"
+    subject: foundations
     prof: Mine Nakipoğlu
     recitation: true
     role: Teaching assistant
     popul: ~60
-    school: Linguistics Dept, Bogazici University
+    school: Boğaziçi University
     syl: /files/syli/102_s18.pdf
   - date: Summer 2018
     title: "S30: Advanced Turkish"
+    subject: turkish
     role: Class assistant
     popul: 10
-    school: Turkish Language and Culture Program, Bogazici University
+    school: Boğaziçi University, Turkish Language and Culture Program
   - date: Summer 2019
-    title: "S25: Upper Indermediate Turkish"
+    title: "S25: Upper Intermediate Turkish"
+    subject: turkish
     role: Class assistant
     popul: 16
-    school: Turkish Language and Culture Program, Bogazici University
+    school: Boğaziçi University, Turkish Language and Culture Program

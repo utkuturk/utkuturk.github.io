@@ -1,4 +1,9 @@
 news:
+  - date: "12/2026"
+    description: "New preprint with Colin Phillips: <em>When do attractors attract? Controlling variability in agreement attraction in production</em>."
+    category: publication
+    extra: '<a href="/files/pdfs/TurkPhillips2026.pdf">pdf</a> · <a href="https://www.psyarxiv.org/preprint/7wyw7/v1">psyarxiv</a>'
+
   - date: "11/2026"
     description: "Review of Dan Parker's <em>Linguistic Illusions: A Case Study on Agreement Attraction</em> (with Radim Lacina) is in press in Journal of Linguistics."
     category: publication

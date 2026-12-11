@@ -1,4 +1,4 @@
-conferences:
+invited:
   - title: "Planning Ahead, Case by Case: How early do speakers plan case?"
     author: "**Turk, U.**"
     topic: "processing"
@@ -9,33 +9,6 @@ conferences:
     place: "UMD, College Park, MD, USA"
     abs: https://linguistics.umd.edu/events/language-science-lunch-talk-utku-turk
     slide: /files/slides/lslt-case2026.pdf
-  - title: Quantifying the cross-linguistic effects of syncretism on agreement attraction
-    author: "**Turk, U., Neu, E.**"
-    topic: "processing"
-    conf: "SCiL: Society for Computation in Linguistics (ACL)"
-    year: 2026
-    month: July
-    istalk: TRUE
-    place: "San Diego, CA, USA"
-    # abs:
-  - title: "Modal Competition in Inferential Contexts: Evidence from Force-Choice Experiments."
-    author: "Boukendour, S., **Turk, U.**, Williams, A., Hacquard, V."
-    topic: "semantics"
-    conf: "ELM 4: Experiments in Linguistics Meaning"
-    year: 2026
-    month: June
-    isposter: TRUE
-    place: "University of Pennsylvania, Philadelphia, PA"
-    # abs:
-  - title: "Frequency modulates structural choices in Turkish non-local derivational morphemes"
-    author: "Neu, E., **Turk, U.**, Bakay, Ō., Dillon, B., Jarosz, G."
-    topic: "processing"
-    conf: "SCiL: Society for Computation in Linguistics (ACL)"
-    month: July
-    place: "San Diego, CA, USA"
-    year: 2026
-    isposter: TRUE
-    # abs:     /files/abstracts/tu11-frequency.pdf
   - title: "Anatomy of morphological planning in sentence production"
     author: "**Turk, U.**"
     topic: "processing"
@@ -45,6 +18,35 @@ conferences:
     isposter: TRUE
     place: "UMD, College Park, MD, USA"
     poster: /files/slides/mayfest2026-poster.pdf
+
+conferences:
+  - title: Quantifying the cross-linguistic effects of syncretism on agreement attraction
+    author: "**Turk, U., Neu, E.**"
+    topic: "processing"
+    conf: "SCiL: Society for Computation in Linguistics (ACL)"
+    year: 2026
+    month: July
+    istalk: TRUE
+    place: "San Diego, CA, USA"
+    abs: https://aclanthology.org/2026.scil-main.16/
+  - title: "Modal Competition in Inferential Contexts: Evidence from Force-Choice Experiments"
+    author: "Boukendour, S., **Turk, U.**, Williams, A., Hacquard, V."
+    topic: "semantics"
+    conf: "ELM 4: Experiments in Linguistics Meaning"
+    year: 2026
+    month: June
+    isposter: TRUE
+    place: "University of Pennsylvania, Philadelphia, PA"
+    abs: /files/abstracts/elm-2026.pdf
+  - title: "Frequency modulates structural choices in Turkish non-local derivational morphemes"
+    author: "Neu, E., **Turk, U.**, Bakay, Ō., Dillon, B., Jarosz, G."
+    topic: "processing"
+    conf: "SCiL: Society for Computation in Linguistics (ACL)"
+    month: July
+    place: "San Diego, CA, USA"
+    year: 2026
+    isposter: TRUE
+    abs: https://aclanthology.org/2026.scil-main.32/
   - title: Tracking structural cues or relying on probabilistic inference in Turkish agreement?
     author: "Bakay, Ō., **Turk, U.**, Demiray, D., Dillon, B."
     topic: "processing"
@@ -99,15 +101,6 @@ conferences:
     year: 2026
     isposter: TRUE
     abs: /files/abstracts/hsp-2026-surface.pdf
-  - title: "Modal Competition in Inferential Contexts: Evidence from Force-Choice Experiments"
-    author: "Boukendour, S., **Turk, U.**, Williams, A., Hacquard, V."
-    topic: "semantics"
-    conf: "ELM 4: Experiments in Linguistic Meaning"
-    month: June
-    place: "University of Pennsylvania: Philadelphia, PA, USA"
-    year: 2026
-    isposter: TRUE
-    abs: /files/abstracts/elm-2026.pdf
   - title: Syntactic alternatives in Turkish polar questions
     author: "**Turk, U.**, Hirsch, A."
     topic: "semantics"

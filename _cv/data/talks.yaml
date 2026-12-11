@@ -1,14 +1,25 @@
 # Edit this file to update the CV. Entries appear in file order.
+- authors: "Türk, Utku"
+  year: 2026
+  title: "Planning ahead, case by case: How early do speakers plan case?"
+  venue: "Talk presented at the Language Science Lunch Talk series, Language Science Center, University of Maryland, College Park, MD."
+  links:
+    - kind: "slides"
+      url: "https://utkuturk.com/files/slides/lslt-case2026.pdf"
+    - kind: "website"
+      url: "https://linguistics.umd.edu/events/language-science-lunch-talk-utku-turk"
 - authors: "Türk, Utku and Neu, Eva"
   year: 2026
   title: "Quantifying the cross-linguistic effects of syncretism on agreement attraction."
   venue: "Talk presented at SCiL: Society for Computation in Linguistics within ACL 2026, San Diego, CA."
 - authors: "Bakay, Özge and Türk, Utku and Demiray, Duygu and Dillon, Brian"
+  year: 2026
   title: "Evidence for the role of abstract subjecthood in Turkish agreement comprehension."
   venue: "Talk presented at the 38th Annual Conference on Human Sentence Processing (HSP 2026), Massachusetts Institute of Technology, MA"
   notes:
     - text: "Also presented as a talk at the TU+11 (11th Workshop on Turkic and Languages in Contact with Turkic), MIT and as a talk in CLS 62: Chicago Linguistics Society"
 - authors: "Neu, Eva and Türk, Utku and Bakay, Özge and Dillon, Brian and Jarosz, Gaja"
+  year: 2026
   title: "Frequency modulates structural choice in Turkish suspended affixation: a latent-process account."
   venue: "Talk presented at the TU+11 (11th Workshop on Turkic and Languages in Contact with Turkic), MIT."
 - authors: "Türk, Utku"

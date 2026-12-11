@@ -5,6 +5,8 @@ comments: false
 sidebar: false
 ---
 
+![[Railway tracks in İzmir, photo by me](https://www.flickr.com/photos/utkuturk/42191743430/)](/images/station_izmir.jpg){fig-alt="Railway tracks in front of a pedestrian bridge" fig-align="center" width="800px"}
+
 ::: {.legend-box}
 <span class="legend-item topic-processing" data-topic="topic-processing">Processing</span>
 <span class="legend-item topic-semantics" data-topic="topic-semantics">Semantics</span>
@@ -175,10 +177,10 @@ cat(paste(render_list(talks_list), collapse = "\n"))
 cat("\n\n## Posters\n\n")
 cat(paste(render_list(posters_list), collapse = "\n"))
 
+cat("\n\n## Invited & Internal Talks\n\n")
+cat(paste(vapply(cv$invited, format_conference, character(1)), collapse = "\n\n"), "\n\n")
+
 ```
-
-## Invited & Internal Talks
-
 
 <!-- this should be numbered too. -->
 

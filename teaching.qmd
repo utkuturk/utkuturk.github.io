@@ -1,151 +1,147 @@
 ---
-title: ""
+pagetitle: "Teaching"
 aliases: [/teaching/]
 comments: false
 sidebar: false
+format:
+  html:
+    css: assets/css/academic.css
 ---
+
+![[A side street in Beyoğlu, photo by me](https://www.flickr.com/photos/utkuturk/42191592360/)](/images/beyoglu.png){fig-alt="A narrow cobbled street lined with buildings" fig-align="center" width="800px"}
 
 ```{r}
 #| echo: false
 #| warning: false
 #| message: false
-#| error: false
 #| results: asis
 
-library(yaml)
+data <- yaml::read_yaml("_data/teaching.yaml")
+escape <- htmltools::htmlEscape
 
-nz_chr <- function(x) ifelse(is.null(x) || identical(x, ""), "", as.character(x))
-term_label <- function(x) {
-  x <- nz_chr(x)
-  if (x == "") return("[]")
-  yr <- sub(".*?(\\d{4}).*$", "\\1", x)
-  if (grepl("^\\d{4}$", yr)) {
-    short <- substr(yr, 3, 4)
-    term  <- trimws(sub("(.*)\\s+\\d{4}$", "\\1", x))
-    sprintf("[%s %s]", term, short)
-  } else sprintf("[%s]", x)
+topics <- c(
+  psycholinguistics = "Psycholinguistics and sentence production",
+  methods = "Computational and research methods",
+  grammar = "Morphology, syntax, and semantics",
+  foundations = "Linguistics foundations",
+  turkish = "Turkish language instruction"
+)
+
+entries <- c(data$instructorumd, data$workshops, data$teachingumd, data$teaching, data$invitedlect)
+
+role_labels <- c(
+  instructor = "Instructor",
+  workshop = "Workshop instructor",
+  assistant = "Teaching assistant",
+  recitation = "Recitation instructor",
+  "class-assistant" = "Class assistant",
+  invited = "Invited lecturer"
+)
+
+role_codes <- function(entry) {
+  code <- if (!is.null(entry$topic)) "invited" else names(role_labels)[match(entry$role, role_labels)]
+  if (isTRUE(entry$recitation)) c(code, "recitation") else code
 }
-teach_row <- function(date, html_right) {
-  sprintf('<div class="teach-item"><span class="teach-term">%s</span><span class="teach-text">%s</span></div>',
-          term_label(date), html_right)
+
+link <- function(url, label) {
+  if (is.null(url)) return(NULL)
+  sprintf('<a href="%s">%s</a>', escape(url, attribute = TRUE), label)
 }
 
-cv <- yaml::read_yaml("_data/teaching.yaml")
+offering <- function(entry) {
+  details <- c(
+    sprintf('<span class="teaching-date">%s</span>', escape(entry$date)),
+    if (!is.null(entry$prof)) paste("with", escape(entry$prof)),
+    if (!is.null(entry$popul)) paste(escape(as.character(entry$popul)), "students"),
+    link(entry$url, "Course site"),
+    link(entry$syl, "Syllabus"),
+    link(entry$materials, "Class notes")
+  )
+  notes <- if (!is.null(entry$notes)) sprintf('<p class="teaching-note">%s</p>', escape(entry$notes)) else ""
+  sprintf('<li>%s%s</li>', paste(details, collapse = '<span class="teaching-separator" aria-hidden="true"> · </span>'), notes)
+}
 
-# ---------- sections ----------
+render_course <- function(course) {
+  first <- course[[1]]
+  lecture <- !is.null(first$topic)
+  title <- if (lecture) first$topic else first$title
+  context <- if (lecture) sprintf('<p class="teaching-context">%s</p>', escape(first$title)) else ""
+  heading <- sprintf('<div><h3>%s</h3>%s</div>', escape(title), context)
 
-
-dagger <- function(t) if (isTRUE(t$recitation)) " <sup>&dagger;</sup>" else ""
-
-umd_rows <- function(items) {
-  if (is.null(items) || !length(items)) return(invisible())
-  out <- vapply(items, function(t) {
-    title <- nz_chr(t$title)
-    prof  <- nz_chr(t$prof)
-    popul <- nz_chr(t$popul)
-    school<- nz_chr(t$school)
-    syl   <- nz_chr(t$syl)
-    url   <- nz_chr(t$url)
-    notes <- nz_chr(t$notes)
-
-    links <- c()
-    if (syl != "") links <- c(links, sprintf('[<a href="%s" target="_blank">syllabus</a>]', syl))
-    if (url != "") links <- c(links, sprintf('[<a href="%s" target="_blank">web</a>]', url))
-    links_html <- if (length(links)) paste(links, collapse = " ") else ""
-
-    notes_html <- if (notes != "") sprintf('<br /><em>%s</em>', notes) else ""
-
-    # Only add <br /> for links if they exist
-    link_line <- if (links_html != "") paste0("<br />", links_html) else ""
-
-    right <- sprintf(
-    '<strong>%s%s</strong>%s<br />%s%s%s%s',
-    title, dagger(t),
-    if (prof != "") paste0(" — with ", prof) else "",
-    if (popul != "") paste0(popul, " students, ") else "",
-    school,
-    link_line,
-    notes_html
-    )
-    teach_row(t$date, right)
+  schools <- vapply(course, function(entry) entry$school, character(1))
+  roles <- lapply(course, role_codes)
+  role_keys <- vapply(roles, paste, collapse = " ", FUN.VALUE = character(1))
+  groups <- paste(schools, role_keys, sep = "\n")
+  metadata <- vapply(unique(groups), function(group) {
+    indices <- which(groups == group)
+    first_offering <- indices[1]
+    codes <- roles[[first_offering]]
+    badges <- sprintf('<span class="teaching-role role-%s">%s</span>', codes, escape(role_labels[codes]))
+    terms <- vapply(course[indices], offering, character(1))
+    sprintf(paste0('<div class="teaching-offerings" data-roles="%s"><p><strong>%s</strong></p>',
+                   '<div class="teaching-roles">%s</div><ul>%s</ul></div>'),
+            role_keys[first_offering], escape(schools[first_offering]), paste0(badges, collapse = ""),
+            paste0(terms, collapse = ""))
   }, character(1))
-  cat(paste(out, collapse = "\n"), "\n")
+
+  emphasis <- if (lecture) "teaching-invited" else switch(
+    first$role,
+    Instructor = "teaching-featured",
+    "Workshop instructor" = "teaching-workshop",
+    ""
+  )
+  sprintf('<article class="%s">%s<div>%s</div></article>',
+          trimws(paste("teaching-row", emphasis)), heading, paste0(metadata, collapse = ""))
 }
 
-cat("## Class Instructor\n\n### University of Maryland\n\n")
-umd_rows(cv$instructorumd)
+role_filters <- sprintf(
+  '<button type="button" class="legend-item role-%s" data-role="%s" aria-pressed="false">%s</button>',
+  names(role_labels), names(role_labels), escape(role_labels)
+)
+cat('<div class="legend-box teaching-filter" role="group" aria-label="Filter by teaching role" hidden>',
+    paste0(role_filters, collapse = ""), '</div>', "\n\n", sep = "")
 
-cat("\n\n## Workshops\n\n")
-if (!is.null(cv$workshops) && length(cv$workshops)) {
-  out <- vapply(cv$workshops, function(w) {
-    title <- nz_chr(w$title)
-    role  <- nz_chr(w$role)
-    school<- nz_chr(w$school)
-    notes <- nz_chr(w$notes)
-    right <- sprintf(
-      '<strong>%s</strong><br />%s, %s%s',
-      title,
-      if (role != "") role else "Workshop",
-      school,
-      if (notes != "") paste0("<br /><em>", notes, "</em>") else ""
-    )
-    teach_row(w$date, right)
+for (topic in names(topics)) {
+  items <- Filter(function(entry) identical(entry$subject, topic), entries)
+  if (!length(items)) next
+  titles <- vapply(items, function(entry) {
+    if (is.null(entry$topic)) entry$title else paste(entry$title, entry$topic)
   }, character(1))
-  cat(paste(out, collapse = "\n"), "\n")
+  cat("\n\n## ", topics[[topic]], " {.teaching-topic}\n\n", sep = "")
+  rows <- vapply(unique(titles), function(title) render_course(items[titles == title]), character(1))
+  cat(paste(rows, collapse = "\n"), "\n\n")
 }
-
-cat("## Invited Lectures\n\n")
-
-if (!is.null(cv$invitedlect) && length(cv$invitedlect)) {
-  out <- vapply(cv$invitedlect, function(t) {
-    topic <- nz_chr(t$topic)
-    title <- nz_chr(t$title)
-    prof  <- nz_chr(t$prof)
-    school<- nz_chr(t$school)
-    right <- sprintf(
-      '<strong>%s</strong><br /><em>%s</em>%s<br />%s',
-      topic,
-      title,
-      if (prof != "") paste0(" — with ", prof) else "",
-      school
-    )
-    teach_row(t$date, right)
-  }, character(1))
-  cat(paste(out, collapse = "\n"), "\n")
-}
-
-cat("\n\n## Teaching Assistant\n\n<em>&dagger; also recitation instructor</em>\n\n### University of Maryland\n\n")
-umd_rows(cv$teachingumd)
-
-cat("\n\n### Boğaziçi University\n\n")
-
-if (!is.null(cv$teaching) && length(cv$teaching)) {
-  out <- vapply(cv$teaching, function(t) {
-    title <- nz_chr(t$title)
-    prof  <- nz_chr(t$prof)
-    popul <- nz_chr(t$popul)
-    school<- nz_chr(t$school)
-    syl   <- nz_chr(t$syl)
-    url   <- nz_chr(t$url)
-    notes <- nz_chr(t$notes)
-
-    links <- c()
-    if (syl != "") links <- c(links, sprintf('[<a href="%s" target="_blank">syllabus</a>]', syl))
-    if (url != "") links <- c(links, sprintf('[<a href="%s" target="_blank">web</a>]', url))
-    links_html <- if (length(links)) paste(links, collapse = " ") else ""
-
-    right <- sprintf(
-      '<strong>%s%s</strong>%s<br />%s students, %s<br />%s%s',
-      title, dagger(t),
-      if (prof != "") paste0(" — with ", prof) else "",
-      if (popul != "") popul else "—",
-      school,
-      links_html,
-      if (notes != "") paste0('<br /><em>', notes, '</em>') else ""
-    )
-    teach_row(t$date, right)
-  }, character(1))
-  cat(paste(out, collapse = "\n"), "\n")
-}
-
 ```
+
+<script>
+const teachingFilter = document.querySelector('.teaching-filter');
+const roleButtons = [...teachingFilter.querySelectorAll('button[data-role]')];
+const teachingTopics = [...document.querySelectorAll('section.teaching-topic')];
+
+function filterTeaching(role) {
+  for (const topic of teachingTopics) {
+    const rows = [...topic.querySelectorAll('.teaching-row')];
+    for (const row of rows) {
+      const offerings = [...row.querySelectorAll('.teaching-offerings')];
+      for (const offering of offerings) {
+        offering.hidden = role !== '' && !offering.dataset.roles.split(' ').includes(role);
+      }
+      row.hidden = offerings.every(offering => offering.hidden);
+    }
+    topic.hidden = rows.every(row => row.hidden);
+  }
+}
+
+for (const button of roleButtons) {
+  button.addEventListener('click', () => {
+    const role = button.classList.contains('active') ? '' : button.dataset.role;
+    for (const roleButton of roleButtons) {
+      const active = roleButton.dataset.role === role;
+      roleButton.classList.toggle('active', active);
+      roleButton.setAttribute('aria-pressed', String(active));
+    }
+    filterTeaching(role);
+  });
+}
+teachingFilter.hidden = false;
+</script>
